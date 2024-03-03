@@ -1,8 +1,9 @@
 # Pixel Pioneers - Project 1: Pac-Man
 
 
-
 ## Team Members
+* 
+* 
 
 ## Index
 * [General Analysis](https://github.com/LaraGuevara/Pac-Man/wiki/General-Analysis)
