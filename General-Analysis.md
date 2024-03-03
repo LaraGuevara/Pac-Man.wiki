@@ -1,4 +1,8 @@
+## Genre
 
+## Similar Games
+
+## Market Positioning
 
 ## Technical Profile
 
