@@ -2,8 +2,13 @@
 
 ## Similar Games
 
-## Market Positioning
-
 ## Technical Profile
 
 ## Game History
+Pac-Man was originally released by [Namco](https://en.wikipedia.org/wiki/Namco) in arcades in Japan on May 21, 1980 and was later brought to North America by [Midway Manufacturing](https://en.wikipedia.org/wiki/Midway_Manufacturing). The game's development was directed by [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani) who created the idea of Pac-Man to break away from the large amount of shooter and sports games present in arcades, with the non-violent theme and colorful appearance capable of appealing to a large audience.
+
+Originally, upon its Japan release, it wasn't an immediate big success but eventually grew to become one, becoming Japan's highest grossing arcade game of 1980. Over in North America, the game also became a success with an aproximate of 30 million Americans spending $8 million a week playing in 1982, being awarded "Best Commercial Arcade Game" that same year at the [1982 Arcade Awards](https://en.wikipedia.org/wiki/Electronic_Games#1982_Arcade_Awards_(1981)). Pac-Man was the United States' highest and second-highestr grossing arcade game of 1981 and 1982 respectively. 
+
+Since then, it has been ported numerous times with versions for the Intellivision, VIC-20, Commodore 64, Apple II, Famicom Disk System, Game Boy... There have also been more recent versions for instance, the game being included in the [Arcade Game Series](https://en.wikipedia.org/wiki/Arcade_Game_Series) for the Xbox One, PlayStation 4 and PC in 2016 and a browser-available [Google Doodle version](https://g.co/kgs/yDjCz4b) created for the game's 30th anniversary.
+
+Additionally, Pac-Man has been a greatly influential game: creating the maze genre of games, the use of AI for the ghost enemies that reacted to the player's actions and it is often creditted as the first game to include power-ups. Furthermore, by deviating from what was at the time most present in arcade games, Pac-Man populated a new and different wave of action games.
