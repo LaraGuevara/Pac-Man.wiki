@@ -1,5 +1,8 @@
-Welcome to the Pac-Man wiki!
+# Pixel Pioneers - Project 1: Pac-Man
 
-![A unicorn icon](https://github.com/unicorn.png)
+## Pac-Man
 
-[Page 2](https://github.com/LaraGuevara/Pac-Man/wiki/p2)
+## Team Members
+
+## Index
+
