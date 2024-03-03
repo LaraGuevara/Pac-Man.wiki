@@ -11,4 +11,5 @@
 * [UI](https://github.com/LaraGuevara/Pac-Man/wiki/UI)
 * [Audio](https://github.com/LaraGuevara/Pac-Man/wiki/Audio)
 * [Art](https://github.com/LaraGuevara/Pac-Man/wiki/Art)
+* [External Links](https://github.com/LaraGuevara/Pac-Man/wiki/External-Links)
 
