@@ -12,6 +12,7 @@
 ### Events
 
 ### Player Character
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Original_PacMan.svg/220px-Original_PacMan.svg.png" width="50" height="50"> **Pac-Man:** Pac-Man is the titular character and the one controlled by the player. The player moves Pac-Man through the level maze, consuming dots and avoiding the ghost enemies attempting to hunt them down. Pac-Man moves slower when consuming dots compared to when he's not.
 
 ### Non-player Characters
 The only characters in-game besides Pac-Man are the enemy ghosts that attempt to chase Pac-Man down. Each ghost has a different method of trying to catch Pac-Man, using a unique artificial intelligence (AI). Listed with both their names and nicknames, they are:
