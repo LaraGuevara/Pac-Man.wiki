@@ -6,7 +6,7 @@
 
 
 ### Lives and Scoring
-The game continues through each level until Pac-Man loses all his lives. At the start of the game, the player starts with three lives. If 10.000 points are collected, an extra life is earned, however the arcade machine could be altered to change the value for the extra life or disable it entirely.
+The game continues through each level until Pac-Man loses all his lives. Lives are lost when Pac-Man is caught by any of the ghost enemies. At the start of the game, the player starts with three lives. If 10.000 points are collected, an extra life is earned, however the arcade machine could be altered to change the value for the extra life or disable it entirely.
 
 Each collected or "consumed" item in the maze makes the player earn a specific value of points. It is important to note that some items in this list are level specific (that's to say, they don't appear in all of the levels). Additionally, the "consumed ghost" points, have to be consecutive, in a streak-like matter. The following table shows the earned points of each item:
 
