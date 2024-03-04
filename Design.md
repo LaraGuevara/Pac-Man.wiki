@@ -16,10 +16,7 @@
 ### Non-player Characters
 The only characters in-game besides Pac-Man are the enemy ghosts that attempt to chase Pac-Man down. Each ghost has a different method of trying to catch Pac-Man, using a unique artificial intelligence (AI). Listed with both their names and nicknames, they are:
 
-<img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469740-blinky.png" width="100" height="100">
-
-![Pac-Man's red ghost: Shadow or Blinky.](https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469740-blinky.png)
-1. **Shadow/Blinky:** the red ghost enemy. This ghost will try to tail Pac-Man. Blinky patrols the top-right corner of the maze and is the fastest of the ghosts, speeding up when there's only a few dots left for the player to consume.
+<img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469740-blinky.png" width="100" height="100"> 1. **Shadow/Blinky:** the red ghost enemy. This ghost will try to tail Pac-Man. Blinky patrols the top-right corner of the maze and is the fastest of the ghosts, speeding up when there's only a few dots left for the player to consume.
 
 ![Pac-Man's pink ghost: Speedy or Pinky.](https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469744-pinky.png)
 2. **Speedy/Pinky:** the pink ghost enemy. This ghost will try to ambush Pac-Man, moving parallel to the player and trying to move towards where the player is going to, four grids ahead of Pac-Man. Pinky patrols the top-left corner.
