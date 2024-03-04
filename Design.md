@@ -4,6 +4,17 @@
 
 ## Gameplay
 
+
+### Lives and Scoring
+
+### Events
+
+### Player Character
+
+### Non-player Characters
+
+### Power-ups
+
 ## Controls
 There's two main control inputs. In the arcade machine these would be:
 1. **Start buttons:** a standard start game button with an option beneath it for two players.
