@@ -29,6 +29,8 @@ Each collected or "consumed" item in the maze makes the player earn a specific v
 
 
 ### Power-ups
+With the appearance of larger dots, Power-Pellets appear near the maze's corners. Along with awarding the player with more points, Power-Pellets function as a power-up, granting the player a limited time ability that allows Pac-Man to consume the enemy ghosts which, if done, awards additional points for each ghost consumed. The ghosts' sprites change while they are able to be consumed by Pac-Man. 
+![Pac-Man after consuming a Power-Pellet, chasing down a ghost.](https://www.giantbomb.com/a/uploads/scale_small/0/118/327526-pacmanpowerpellet.jpg)
 
 ### Events
 After a certain number of levels are played, there are "intermitions" reffered to as "coffee breaks" that serve as comedic cutscenes. There are three of these, appearing after level two, five and nine, respectively. After that, since the player can keep playing levels beyond these, the third cutscene will repeat several times.
