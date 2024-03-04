@@ -1,9 +1,28 @@
 ## Narrative Structure
 
 ## Level Analysis
+Each level increases the difficulty of the game in different ways:
+* The ghosts' speed increases, making them harder to dodge.
+* The effect after consuming a Power-Pellet lasts for shorter periods of time.
+* Power-Pellets eventually disappear, never giving the player the ability to be momentarily safe from the ghosts.
+
+There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however. This is due to an integer overflow that causes the right side of the screen/maze to not load correctly:
+
+![Image of Pac-Man's 256th unbeatable level with the right side of the maze glitched.](https://static.wikia.nocookie.net/pacman/images/6/6f/PACMAN_lastLevel_01.jpg/revision/latest?cb=20130430135113)
+
+### Level 1
+
+
+***
+
+### Level 2
+
+
+***
+
 
 ## Gameplay
-
+The gameplay consists in the player controlling Pac-Man through the level's maze, avoiding the enemy ghosts while consuming dots that are within the maze. Once all the dots are consumed, the level is beat and the player can continue onto the next one, completing as many levels as possible before losing all their lives. 
 
 ***
 
