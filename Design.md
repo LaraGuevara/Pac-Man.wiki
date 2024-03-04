@@ -5,9 +5,9 @@
 ## Gameplay
 
 
-### Lives and Scoring
-
 ***
+
+### Lives and Scoring
 
 The game continues through each level until Pac-Man loses all his lives. Lives are lost when Pac-Man is caught by any of the ghost enemies. At the start of the game, the player starts with three lives. If 10.000 points are collected, an extra life is earned, however the arcade machine could be altered to change the value for the extra life or disable it entirely.
 
@@ -31,31 +31,30 @@ Each collected or "consumed" item in the maze makes the player earn a specific v
 | Key                 | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/a/ad/PacKey.jpg/32px-PacKey.jpg" width="20" height="20">  | 5000          |
 
 
-### Power-ups
-
 ***
 
+### Power-ups
 With the appearance of larger dots, Power-Pellets appear near the maze's corners. Along with awarding the player with more points, Power-Pellets function as a power-up, granting the player a limited time ability that allows Pac-Man to consume the enemy ghosts which, if done, awards additional points for each ghost consumed. The ghosts' sprites change while they are able to be consumed by Pac-Man. 
 
 ![Pac-Man after consuming a Power-Pellet, chasing down a ghost.](https://www.giantbomb.com/a/uploads/scale_small/0/118/327526-pacmanpowerpellet.jpg)
 
-### Events
 
 ***
 
+### Events
 After a certain number of levels are played, there are "intermitions" reffered to as "coffee breaks" that serve as comedic cutscenes. There are three of these, appearing after level two, five and nine, respectively. After that, since the player can keep playing levels beyond these, the third cutscene will repeat several times.
 ![Image of the "coffee break" cutscene that plays after completing level two.](https://static.wikia.nocookie.net/pacman/images/2/21/PMCB1.jpeg/revision/latest?cb=20191001123345)
 
-### Player Character
 
 ***
 
+### Player Character
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Original_PacMan.svg/220px-Original_PacMan.svg.png" width="50" height="50"> **Pac-Man:** Pac-Man is the titular character and the one controlled by the player. The player moves Pac-Man through the level maze, consuming dots and avoiding the ghost enemies attempting to hunt them down. Pac-Man moves slower when consuming dots compared to when he's not.
 
-### Non-player Characters
 
 ***
 
+### Non-player Characters
 The only characters in-game besides Pac-Man are the enemy ghosts that attempt to chase Pac-Man down. Each ghost has a different method of trying to catch Pac-Man, using a unique artificial intelligence (AI). Listed with both their names and nicknames, they are:
 
 <img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469740-blinky.png" width="50" height="50"> 1. **Shadow/Blinky:** the red ghost enemy. This ghost will try to tail Pac-Man. Blinky patrols the top-right corner of the maze and is the fastest of the ghosts, speeding up when there's only a few dots left for the player to consume.
