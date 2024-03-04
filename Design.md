@@ -32,7 +32,7 @@ Each collected or "consumed" item in the maze makes the player earn a specific v
 
 ### Events
 After a certain number of levels are played, there are "intermitions" reffered to as "coffee breaks" that serve as comedic cutscenes. There are three of these, appearing after level two, five and nine, respectively. After that, since the player can keep playing levels beyond these, the third cutscene will repeat several times.
-<img src="https://static.wikia.nocookie.net/pacman/images/2/21/PMCB1.jpeg/revision/latest/scale-to-width-down/1000?cb=20191001123345" width="64" height="128">
+![Image of the "coffee break" cutscene that plays after completing level two.](https://static.wikia.nocookie.net/pacman/images/2/21/PMCB1.jpeg/revision/latest?cb=20191001123345)
 
 ### Player Character
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Original_PacMan.svg/220px-Original_PacMan.svg.png" width="50" height="50"> **Pac-Man:** Pac-Man is the titular character and the one controlled by the player. The player moves Pac-Man through the level maze, consuming dots and avoiding the ghost enemies attempting to hunt them down. Pac-Man moves slower when consuming dots compared to when he's not.
