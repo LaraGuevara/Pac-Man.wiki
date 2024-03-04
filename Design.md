@@ -11,18 +11,18 @@
 | --- | --- | --- |
 | Dots                |                                      | 10            |
 | Power-Pellet        |                                      | 50            |
-| 1st consumed ghost  | <img src="" width="20" height="20">  | 200           |
-| 2nd consumed ghost  | <img src="" width="20" height="20">  | 400           |
-| 3rd consumed ghost  | <img src="" width="20" height="20">  | 800           |
-| 4th consumed ghost  | <img src="" width="20" height="20">  | 1600          |
-| Cherry              | <img src="" width="20" height="20">  | 100           |
-| Strawberry          | <img src="" width="20" height="20">  | 300           |
-| Orange              | <img src="" width="20" height="20">  | 500           |
-| Apple               | <img src="" width="20" height="20">  | 700           |
-| Melon               | <img src="" width="20" height="20">  | 1000          |
-| Galaxian Flagship   | <img src="" width="20" height="20">  | 2000          |
-| Bell                | <img src="" width="20" height="20">  | 3000          |
-| Key                 | <img src="" width="20" height="20">  | 5000          |
+| 1st consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 200           |
+| 2nd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 400           |
+| 3rd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 800           |
+| 4th consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 1600          |
+| Cherry              | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/2/28/PacCherry.jpg/32px-PacCherry.jpg" width="20" height="20">  | 100           |
+| Strawberry          | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/4/45/PacStrawberry.jpg/32px-PacStrawberry.jpg" width="20" height="20">  | 300           |
+| Orange              | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/1/1b/PacOrange.jpg/32px-PacOrange.jpg" width="20" height="20">  | 500           |
+| Apple               | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/7/74/PacApple.jpg/32px-PacApple.jpg" width="20" height="20">  | 700           |
+| Melon               | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/2/25/PacMelon.jpg/32px-PacMelon.jpg" width="20" height="20">  | 1000          |
+| Galaxian Flagship   | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/9/99/PacGalboss.jpg/32px-PacGalboss.jpg" width="20" height="20">  | 2000          |
+| Bell                | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/1/1c/PacBell.jpg/32px-PacBell.jpg" width="20" height="20">  | 3000          |
+| Key                 | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/a/ad/PacKey.jpg/32px-PacKey.jpg" width="20" height="20">  | 5000          |
 
 
 ### Power-ups
