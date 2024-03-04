@@ -18,14 +18,11 @@ The only characters in-game besides Pac-Man are the enemy ghosts that attempt to
 
 <img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469740-blinky.png" width="50" height="50"> 1. **Shadow/Blinky:** the red ghost enemy. This ghost will try to tail Pac-Man. Blinky patrols the top-right corner of the maze and is the fastest of the ghosts, speeding up when there's only a few dots left for the player to consume.
 
-![Pac-Man's pink ghost: Speedy or Pinky.](https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469744-pinky.png)
-2. **Speedy/Pinky:** the pink ghost enemy. This ghost will try to ambush Pac-Man, moving parallel to the player and trying to move towards where the player is going to, four grids ahead of Pac-Man. Pinky patrols the top-left corner.
+<img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469744-pinky.png" width="50" height="50"> 2. **Speedy/Pinky:** the pink ghost enemy. This ghost will try to ambush Pac-Man, moving parallel to the player and trying to move towards where the player is going to, four grids ahead of Pac-Man. Pinky patrols the top-left corner.
 
-![Pac-Man's blue ghost: Bashful or Inky.](https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469741-inky.png)
-3. **Bashful/Inky:** the (light) blue ghost enemy. This ghost will "work with" Pinky, trying to position Pac-Man within itself and Pinky to trap the player. Inky patrols the bottom-right corner.
+<img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469741-inky.png" width="50" height="50"> 3. **Bashful/Inky:** the (light) blue ghost enemy. This ghost will "work with" Pinky, trying to position Pac-Man within itself and Pinky to trap the player. Inky patrols the bottom-right corner.
 
-![Pac-Man's orange ghost: Pokey or Clyde.](https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469743-orange.png)
-4. **Pokey/Clyde:** the orange ghost enemy. This ghost will switch between chasing Pac-Man when far away from him (8 grids or more) and running away from him when close (less than 8 grids). Clyde patrols the bottom-left corner and is considered the most unpredictable of the ghosts.
+<img src="https://www.giantbomb.com/a/uploads/scale_small/8/87790/2469743-orange.png" width="50" height="50"> 4. **Pokey/Clyde:** the orange ghost enemy. This ghost will switch between chasing Pac-Man when far away from him (8 grids or more) and running away from him when close (less than 8 grids). Clyde patrols the bottom-left corner and is considered the most unpredictable of the ghosts.
 
 ## Controls
 There's two main control inputs. In the arcade machine these would be:
