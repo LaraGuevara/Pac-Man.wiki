@@ -7,6 +7,22 @@
 
 ### Lives and Scoring
 
+| **Item**            | **Image**                            | **Points**    |
+| Dots                |                                      | 10            |
+| Power-Pellet        |                                      | 50            |
+| 1st consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 200           |
+| 2nd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 400           |
+| 3rd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 800           |
+| 4th consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 1600          |
+| Cherry              | <img src="" width="20" height="20">  | 100           |
+| Strawberry          | <img src="" width="20" height="20">  | 300           |
+| Orange              | <img src="" width="20" height="20">  | 500           |
+| Apple               | <img src="" width="20" height="20">  | 700           |
+| Melon               | <img src="" width="20" height="20">  | 1000          |
+| Galaxian Flagship   | <img src="" width="20" height="20">  | 2000          |
+| Bell                | <img src="" width="20" height="20">  | 3000          |
+| Key                 | <img src="" width="20" height="20">  | 5000          |
+
 ### Power-ups
 
 ### Events
