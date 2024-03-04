@@ -18,6 +18,17 @@ Links to external websites and sources used for the making of this wiki.
 
 ## Design
 * 
+* [The Story Behind Pac-Man, a Super Popular Video Game of the ’80s. ThoughtCo.](https://www.thoughtco.com/pac-man-game-1779412)
+* [Pac-Man. Wikipedia.](https://en.wikipedia.org/wiki/Pac-Man)
+* [Pac-Man Video Arcade Game for Sale | Arcade Specialties Game Rentals.](https://arcadespecialties.com/arcade-games-for-sale/vintage-arcade-games/pac-man/)
+* [StrategyWiki. (2022, October 2). Pac-Man/Gameplay](https://strategywiki.org/wiki/Pac-Man/Gameplay)
+* [Pac-Man (game). Pac-Man Wiki; Fandom, Inc.](https://pacman.fandom.com/wiki/Pac-Man_(game))
+* [Blinky (Character) - Giant Bomb.](https://www.giantbomb.com/blinky/3005-138/)
+* [Pinky (Character) - Giant Bomb.](https://www.giantbomb.com/pinky/3005-144/)
+* [Inky (Character) - Giant Bomb.](https://www.giantbomb.com/inky/3005-245/)
+* [Clyde (Character) - Giant Bomb.](https://www.giantbomb.com/clyde/3005-320/)
+* [Pac-Man (character). Wikipedia.](https://en.wikipedia.org/wiki/Pac-Man_%28character%29)
+* [Power Pellet (Object) - Giant Bomb.](https://www.giantbomb.com/power-pellet/3055-685/)
 
 ## UI
 * 
