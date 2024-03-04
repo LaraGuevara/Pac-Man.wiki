@@ -10,10 +10,10 @@
 | **Item**            | **Image**                            | **Points**    |
 | Dots                |                                      | 10            |
 | Power-Pellet        |                                      | 50            |
-| 1st consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 200           |
-| 2nd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 400           |
-| 3rd consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 800           |
-| 4th consumed ghost  | <img src="https://static.wikia.nocookie.net/pacman/images/5/56/Vulnerable-ghost.png/revision/latest?cb=20181106204925" width="20" height="20">  | 1600          |
+| 1st consumed ghost  | <img src="" width="20" height="20">  | 200           |
+| 2nd consumed ghost  | <img src="" width="20" height="20">  | 400           |
+| 3rd consumed ghost  | <img src="" width="20" height="20">  | 800           |
+| 4th consumed ghost  | <img src="" width="20" height="20">  | 1600          |
 | Cherry              | <img src="" width="20" height="20">  | 100           |
 | Strawberry          | <img src="" width="20" height="20">  | 300           |
 | Orange              | <img src="" width="20" height="20">  | 500           |
