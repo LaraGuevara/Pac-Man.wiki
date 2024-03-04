@@ -7,8 +7,8 @@
 
 ### Lives and Scoring
 
-***
 | **Item**            | **Image**                            | **Points**    |
+| --- | --- | --- |
 | Dots                |                                      | 10            |
 | Power-Pellet        |                                      | 50            |
 | 1st consumed ghost  | <img src="" width="20" height="20">  | 200           |
@@ -23,7 +23,6 @@
 | Galaxian Flagship   | <img src="" width="20" height="20">  | 2000          |
 | Bell                | <img src="" width="20" height="20">  | 3000          |
 | Key                 | <img src="" width="20" height="20">  | 5000          |
-***
 
 
 ### Power-ups
