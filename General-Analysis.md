@@ -1,4 +1,5 @@
 ## Genre
+Pac-Man is a [maze](https://en.wikipedia.org/wiki/List_of_maze_video_games) and [action game](https://en.wikipedia.org/wiki/Action_game) or a maze chase game. A maze game describes any game in which the player's character is in a maze. The action genre has many sub-genres (for instance rhythm games or platform games) but, generally, it describes games that uses some form of physical challenge as user-input, such as quick-time reactions or hand-eye coordination.
 
 ## Similar Games
 
