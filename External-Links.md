@@ -34,7 +34,9 @@ Links to external websites and sources used for the making of this wiki.
 * 
 
 ## Audio
-* 
+* [ClassicGaming.cc. Pac-Man.](https://www.classicgaming.cc/classics/pac-man/sounds)
+* [Arcade - Pac-Man - Sound Effects - The Sounds Resource.](https://www.sounds-resource.com/arcade/pacman/sound/10603/)
+* [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
 
 ## Art
 * 
