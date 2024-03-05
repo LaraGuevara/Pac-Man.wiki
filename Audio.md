@@ -4,7 +4,7 @@ Pac-Man is a game based mostly on sound effects with no real background music pr
 
 | **Sound**  | **When does it play?** | **Image**         |
 | ------------- | ------------- | ------------- |
-| [game_start](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/game_start.wav)  | Plays right before the level starts.  | <img src="https://static.wikia.nocookie.net/pacman/images/a/a0/Puck_Man_%28Arcade%29_%28MAME_0.235%29.png/revision/latest?cb=20210910125345"> |
+| [game_start](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/game_start.wav)  | Plays right before the level starts.  | <img src="https://www.vgmpf.com/Wiki/images/5/52/Pac-Man_-_ARC_-_Game_Start.png"> |
 | [munch_1](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/munch_1.wav) & [munch_2](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/munch_2.wav)  | The two sounds that make up the sound of Pac-Man consuming dots. The full sound plays every two dots (the first half playing with the first dot and the other half when the second dot is eaten).  | ------------- |
 | [power_pellet](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/power_pellet.wav)  | Plays while Pac-Man is under the effect of the Power-Pellet power-up.  | ------------- |
 | [eat_ghost](https://github.com/LaraGuevara/Pac-Man/blob/main/game%20audio/eat_ghost.wav)  | Plays when Pac-Man consumes a ghost while under the effect of a Power-Pellet.  | ------------- |
