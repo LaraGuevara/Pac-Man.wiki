@@ -1,4 +1,5 @@
 Click [here](https://github.com/LaraGuevara/Pac-Man/tree/main/game%20audio) to see the entire game audio folder.
+
 Pac-Man is a game based mostly on sound effects with no real background music present in the game's levels, only short jingles. For this reason, the sound can all be treated as sound effects.
 
 | **Sound**  | **When does it play?** | **Image**         |
