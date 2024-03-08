@@ -26,6 +26,12 @@ The gameplay consists in the player controlling Pac-Man through the level's maze
 
 ***
 
+### Room Objects
+
+
+
+***
+
 ### Lives and Scoring
 
 The game continues through each level until Pac-Man loses all his lives. Lives are lost when Pac-Man is caught by any of the ghost enemies. At the start of the game, the player starts with three lives. If 10.000 points are collected, an extra life is earned, however the arcade machine could be altered to change the value for the extra life or disable it entirely.
