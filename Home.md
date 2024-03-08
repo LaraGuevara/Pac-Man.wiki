@@ -5,8 +5,10 @@ Pac-Man is a maze game developed for arcades by [Namco](https://en.wikipedia.org
 
 ## Team Members
 
-* Maria Besora ([mariabeo](https://github.com/mariabeo)) -> 
-* Lara Guevara ([LaraGuevara](https://github.com/LaraGuevara)) ->
+![image0](https://github.com/LaraGuevara/Pac-Man/assets/159762558/f1c4f22b-3154-45c0-a534-13f8a102a9e9)
+
+* Maria Besora ([mariabeo](https://github.com/mariabeo)) ->  Code & Art/Design
+* Lara Guevara ([LaraGuevara](https://github.com/LaraGuevara)) -> Code & Q/A
 
 ## Index
 * [General Analysis](https://github.com/LaraGuevara/Pac-Man/wiki/General-Analysis)
