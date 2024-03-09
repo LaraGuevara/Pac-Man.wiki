@@ -5,10 +5,16 @@ Pac-Man is a [maze](https://en.wikipedia.org/wiki/List_of_maze_video_games) and 
 
 [Route-16](https://en.wikipedia.org/wiki/Route-16_(video_game))(1981)is a maze based game, similar to Pac-Man it has the basic mechanics, collect and escape. In the game you are a car, that has to go through 16 mazes to complete a level. Additionally, you collect coins and avoid other cars. It also has a fuel mechanic, different from Pac-Man.
 
-![game screenshot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4fWCZS6rTVN9FEdHSySxpJiH9Lcj8gxrXyw&usqp=CAU)
+![route16 game screenshot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4fWCZS6rTVN9FEdHSySxpJiH9Lcj8gxrXyw&usqp=CAU)
 
+
+[Lock'n'Chase](https://en.wikipedia.org/wiki/Lock_%27n%27_Chase)is another maze game that has resemblance to Pac-Man. Released is 1981(Just as Route-16), this game has the same mechanisms as Pac-Man, however, the protagonist is thief that runs away from cops and collects coins in the mazes. Overall, this game is the most similar to Pac-Man.
+
+![Locknchase game screenshot](https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/Locknchase.png/220px-Locknchase.png)
 
 ## Technical Profile
+
+
 
 ## Game History
 Pac-Man was originally released by [Namco](https://en.wikipedia.org/wiki/Namco) in arcades in Japan on May 21, 1980 and was later brought to North America by [Midway Manufacturing](https://en.wikipedia.org/wiki/Midway_Manufacturing). The game's development was directed by [Toru Iwatani](https://en.wikipedia.org/wiki/Toru_Iwatani) who created the idea of Pac-Man to break away from the large amount of shooter and sports games present in arcades, with the non-violent theme and colorful appearance capable of appealing to a large audience.
