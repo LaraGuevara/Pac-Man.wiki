@@ -1,7 +1,11 @@
 ## Narrative Structure
 
 ## Level Analysis
-Each level increases the difficulty of the game in different ways:
+While later, additional Pac-Man games feature more variations of mazes, the original arcade game only featured one maze:
+
+![The maze featured in Pac-Man before the level begins.](https://static.wikia.nocookie.net/pacman/images/0/00/Pac-Man.png/revision/latest?cb=20131228020207)
+
+Despite this, each level does increase in difficulty in different ways:
 * The ghosts' speed increases, making them harder to dodge.
 * The effect after consuming a Power-Pellet lasts for shorter periods of time.
 * Power-Pellets eventually disappear, never giving the player the ability to be momentarily safe from the ghosts.
@@ -12,11 +16,19 @@ There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however.
 
 ### Level 1
 
+**Special items that appear in the maze**
+
+| Item          |  Image        |  Points       |
+| Cherry        | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/2/28/PacCherry.jpg/32px-PacCherry.jpg" width="20" height="20"> | 100           |
 
 ***
 
 ### Level 2
 
+**Special items that appear in the maze**
+
+| Item          |  Image        |  Points       |
+| Strawberry    | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/4/45/PacStrawberry.jpg/32px-PacStrawberry.jpg" width="20" height="20"> | 300           |
 
 ***
 
@@ -28,7 +40,7 @@ The gameplay consists in the player controlling Pac-Man through the level's maze
 
 ### Room Objects
 
-Since Pac-Man is set within a maze, the maze's walls are the main room object present in the game so that the player and the ghosts don't go through the walls. There's also a type of "door" stopping the player's entry into the "ghost room," which is where the ghost enemies go after being eaten to regenerate.
+Since Pac-Man is set within a maze, the maze's walls are the main room object present in the game so that the player and the ghosts don't go through the walls. There's also a type of "door" stopping the player's entry into the "ghost room," which is where the ghost enemies go after being eaten to regenerate. There are also two "side doors" at either side of the maze that loops back to the other side of the maze- that is to say, if you leave through the left side door, you'll re-enter the screen through the right side door.
 
 ![Picture of the game's ghost room.](https://static.wikia.nocookie.net/pacman/images/d/d5/Ghosthome.jpg/revision/latest?cb=20120427000635)
 
