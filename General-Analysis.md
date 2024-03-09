@@ -3,6 +3,11 @@ Pac-Man is a [maze](https://en.wikipedia.org/wiki/List_of_maze_video_games) and 
 
 ## Similar Games
 
+[Route-16](https://en.wikipedia.org/wiki/Route-16_(video_game))(1981)is a maze based game, similar to Pac-Man it has the basic mechanics, collect and escape. In the game you are a car, that has to go through 16 mazes to complete a level. Additionally, you collect coins and avoid other cars. It also has a fuel mechanic, different from Pac-Man.
+
+![game screenshot](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4fWCZS6rTVN9FEdHSySxpJiH9Lcj8gxrXyw&usqp=CAU)
+
+
 ## Technical Profile
 
 ## Game History
