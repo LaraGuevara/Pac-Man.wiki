@@ -22,7 +22,7 @@ Click [here](https://github.com/LaraGuevara/Pac-Man/tree/main/game_sprites) to a
 ## Level art
 Click [here](https://github.com/LaraGuevara/Pac-Man/tree/main/tilemap) to access the tile maps.
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 Intro Animation Art:
 
 The intro to game is a presentation of every character in the game and a simple explanation of how it works. Firstly, the screen gets filled with letters, numbers and symbols of every colour, showing the range in the game. Then every character gets introduced with their name, also introducing the escape-catch mechanic with the score system. Finally, there is a short gameplay to understand how the game works. 
