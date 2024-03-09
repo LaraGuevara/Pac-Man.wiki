@@ -14,6 +14,13 @@ Pac-Man is a [maze](https://en.wikipedia.org/wiki/List_of_maze_video_games) and 
 
 ## Technical Profile
 
+We are designing the game for the original arcade from 1980, so it's technical profile is the oldest of all the versions.
+
+The main CPU is a Z80 (running 3.072 Mhz), also used for the sound (just as a NeoGeo).
+![z80cup](https://i.ebayimg.com/images/g/PrwAAOSwcnpTnBg6/s-l1600.jpg)
+
+
+The sound chip is a three-way Waveform Sound Generator. It had a 224 x 288 video resolution, 16kb Rom and 4kb RAM.
 
 
 ## Game History
