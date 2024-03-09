@@ -17,7 +17,9 @@ Links to external websites and sources used for the making of this wiki.
 * [Buy ARCADE GAME SERIES 3-in-1 Pack. Xbox. (2024)](https://www.xbox.com/en-US/games/store/arcade-game-series-3-in-1-pack/bppfwjz0qtv2)
 
 ## Design
-* 
+* [Regeneration Chamber. Pac-Man Wiki; Fandom, Inc.](https://pacman.fandom.com/wiki/Regeneration_Chamber)
+* [Maze. Pac-Man Wiki; Fandom, Inc.](https://pacman.fandom.com/wiki/Maze)
+* [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
 * [The Story Behind Pac-Man, a Super Popular Video Game of the ’80s. ThoughtCo.](https://www.thoughtco.com/pac-man-game-1779412)
 * [Pac-Man. Wikipedia.](https://en.wikipedia.org/wiki/Pac-Man)
 * [Pac-Man Video Arcade Game for Sale | Arcade Specialties Game Rentals.](https://arcadespecialties.com/arcade-games-for-sale/vintage-arcade-games/pac-man/)
@@ -31,6 +33,9 @@ Links to external websites and sources used for the making of this wiki.
 * [Power Pellet (Object) - Giant Bomb.](https://www.giantbomb.com/power-pellet/3055-685/)
 
 ## UI
+* [Old Classic Retro Gaming. Arcade Game: Pac-Man (1980 Namco (Midway License for US release)). YouTube.](https://www.youtube.com/watch?v=dScq4P5gn4A&t=147s)
+* [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
+* [Arcade - Pac-Man - The Spriters Resource. (2023).](https://www.spriters-resource.com/arcade/pacman/)
 * 
 
 ## Audio
@@ -39,4 +44,6 @@ Links to external websites and sources used for the making of this wiki.
 * [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
 
 ## Art
+* 
+* [Arcade - Pac-Man - The Spriters Resource. (2023).](https://www.spriters-resource.com/arcade/pacman/)
 * 
