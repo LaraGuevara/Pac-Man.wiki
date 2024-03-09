@@ -1,6 +1,6 @@
 ## Narrative Structure
 
-In the 1980 game, there is no clear plot or background narrative. There's three brief cutscenes after a certain number of completed levels, known as [coffee breaks](https://github.com/LaraGuevara/Pac-Man/wiki/Design#events), however these are short and mostly humorous instead of holding an actual storyline. It is to note that these cutscenes imply that the ghost enemies are not actually ghosts, their appearance present in games being showcased as a kind of "cloak" or "diguise," with [Blinky's]() appearance beneath it revealed in the third coffee break.
+In the 1980 game, there is no clear plot or background narrative. There's three brief cutscenes after a certain number of completed levels, known as [coffee breaks](https://github.com/LaraGuevara/Pac-Man/wiki/Design#events), however these are short and mostly humorous instead of holding an actual storyline. It is to note that these cutscenes imply that the ghost enemies are not actually ghosts, their appearance present in games being showcased as a kind of "cloak" or "diguise," with [Blinky's](https://github.com/LaraGuevara/Pac-Man/wiki/Design#non-player-characters) appearance beneath it revealed in the third coffee break.
 
 ![Image of the third "coffee break" with Blinky dragging the ghost disguise.](https://static.wikia.nocookie.net/pacman/images/1/15/PMCB6.jpeg/revision/latest/scale-to-width-down/1000?cb=20191009190245)
 
