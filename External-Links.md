@@ -54,4 +54,3 @@ Links to external websites and sources used for the making of this wiki.
 * [Pac-Man, Pac-Man Wiki](https://pacman.fandom.com/wiki/Pac-Man_(game))
 * [Pac-Man Machine, Arcadedirect](https://arcadedirect.co.uk/original-pacman-arcade-machine/)
 * [Arcade - Pac-Man - The Spriters Resource. (2023).](https://www.spriters-resource.com/arcade/pacman/)
-* 
