@@ -1,7 +1,7 @@
 ## Narrative Structure
 
 ## Level Analysis
-While later, additional Pac-Man games feature more variations of mazes, the original arcade game only featured one maze:
+All the levels feature the four enemy ghosts attempting to hunt down Pac-Man. While later, additional Pac-Man games feature more variations of mazes, the original arcade game only featured one maze:
 
 ![The maze featured in Pac-Man before the level begins.](https://static.wikia.nocookie.net/pacman/images/0/00/Pac-Man.png/revision/latest?cb=20131228020207)
 
@@ -16,7 +16,7 @@ There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however.
 
 ### Level 1
 
-**Special items that appear in the maze**
+**Special items that appear in the maze:**
 
 | Item          |  Image        |  Points       |
 | ------------- | ------------- | ------------- |
@@ -26,7 +26,7 @@ There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however.
 
 ### Level 2
 
-**Special items that appear in the maze**
+**Special items that appear in the maze:**
 
 | Item          |  Image        |  Points       |
 | ------------- | ------------- | ------------- |
