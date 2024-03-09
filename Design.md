@@ -19,6 +19,7 @@ There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however.
 **Special items that appear in the maze**
 
 | Item          |  Image        |  Points       |
+| ------------- | ------------- | ------------- |
 | Cherry        | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/2/28/PacCherry.jpg/32px-PacCherry.jpg" width="20" height="20"> | 100           |
 
 ***
@@ -28,6 +29,7 @@ There's a total of 256 levels in Pac-Man- the 256th level is unbeatable however.
 **Special items that appear in the maze**
 
 | Item          |  Image        |  Points       |
+| ------------- | ------------- | ------------- |
 | Strawberry    | <img src="https://cdn.wikimg.net/en/strategywiki/images/thumb/4/45/PacStrawberry.jpg/32px-PacStrawberry.jpg" width="20" height="20"> | 300           |
 
 ***
