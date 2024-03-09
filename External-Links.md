@@ -10,6 +10,7 @@ Links to external websites and sources used for the making of this wiki.
 * [Lock'n'Chase. Wikipedia.](https://en.wikipedia.org/wiki/Lock_%27n%27_Chase)
 * [Route-16. Wikipedia.](https://en.wikipedia.org/wiki/Route-16_(video_game))
 * [Pac-Man, Technical Datasheet. Arcadeología.](https://arcadeologia.es/en/machines/pac-man-41.html)
+* [Pac-Man, Arcade manual](https://pacman.holenet.info/pacman_opmanual.pdf)
 * [The Story Behind Pac-Man, a Super Popular Video Game of the ’80s. ThoughtCo.](https://www.thoughtco.com/pac-man-game-1779412)
 * [Pac-Man. Wikipedia.](https://en.wikipedia.org/wiki/Pac-Man)
 * [Namco. Wikipedia.](https://en.wikipedia.org/wiki/Namco)
