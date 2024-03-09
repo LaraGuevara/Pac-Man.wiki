@@ -1,7 +1,7 @@
 ## Menu Workflow
 
 
-![menuflow_pacman](https://github.com/LaraGuevara/Pac-Man/assets/159762558/f9772980-c5a2-474c-9505-398fb1258127)
+![menuworkflowpacman](https://github.com/LaraGuevara/Pac-Man/assets/159762558/06c4b5f1-b3cb-447c-83ce-dc1490087e01)
 
 ## HUD Analysis
 
