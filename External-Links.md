@@ -48,6 +48,10 @@ Links to external websites and sources used for the making of this wiki.
 * [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
 
 ## Art
-* 
+* [Pac-Man original concept art, Demilked](https://www.demilked.com/pac-man-original-drawings-toru-iwatani/)
+* [Pac-Man 82 cartoon concept art, Reddit](https://www.reddit.com/r/Pacman/comments/11a67bj/model_sheetsconcept_art_from_the_1982_pacman/)
+* [Pac-Man VS, Wikipedia](https://en.wikipedia.org/wiki/Pac-Man_Vs.)
+* [Pac-Man, Pac-Man Wiki](https://pacman.fandom.com/wiki/Pac-Man_(game))
+* [Pac-Man Machine, Arcadedirect](https://arcadedirect.co.uk/original-pacman-arcade-machine/)
 * [Arcade - Pac-Man - The Spriters Resource. (2023).](https://www.spriters-resource.com/arcade/pacman/)
 * 
