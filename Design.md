@@ -28,7 +28,9 @@ The gameplay consists in the player controlling Pac-Man through the level's maze
 
 ### Room Objects
 
+Since Pac-Man is set within a maze, the maze's walls are the main room object present in the game so that the player and the ghosts don't go through the walls. There's also a type of "door" stopping the player's entry into the "ghost room," which is where the ghost enemies go after being eaten to regenerate.
 
+![Picture of the game's ghost room.](https://static.wikia.nocookie.net/pacman/images/d/d5/Ghosthome.jpg/revision/latest?cb=20120427000635)
 
 ***
 
