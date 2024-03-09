@@ -40,7 +40,6 @@ Links to external websites and sources used for the making of this wiki.
 * [Pac-Man (ARC. (2020). Pac-Man (ARC) - Video Game Music Preservation Foundation Wiki.](https://www.vgmpf.com/Wiki/index.php/Pac-Man_(ARC))
 * [Pac-Man - Arcade - Artwork - Game Over Screen. (2024). Gamesdatabase.org.](https://www.gamesdatabase.org/media/arcade/artwork-game-over-screen/1981/hack/pac-man)
 * [Arcade - Pac-Man - The Spriters Resource. (2023).](https://www.spriters-resource.com/arcade/pacman/)
-* 
 
 ## Audio
 * [ClassicGaming.cc. Pac-Man.](https://www.classicgaming.cc/classics/pac-man/sounds)
