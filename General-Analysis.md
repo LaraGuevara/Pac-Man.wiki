@@ -21,7 +21,7 @@ The main CPU is a Z80 (running 3.072 Mhz), also used for the sound (just as a Ne
 
 
 The sound chip is a three-way Waveform Sound Generator. It had a 224 x 288 video resolution, 16kb Rom and 4kb RAM.
-For more detail check the [manual](https://pacman.holenet.info/pacman_opmanual.pdf)
+To know every component in detail check the [manual](https://pacman.holenet.info/pacman_opmanual.pdf).
 
 
 ## Game History
