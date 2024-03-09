@@ -1,5 +1,8 @@
 ## Menu Workflow
 
+
+![menuflow_pacman](https://github.com/LaraGuevara/Pac-Man/assets/159762558/f9772980-c5a2-474c-9505-398fb1258127)
+
 ## HUD Analysis
 
 * **1UP/Score:** Located in the top-left corner and labeled with the text "1UP", this showcases the points collected by the player. It is important to note that if two players were playing a similar value labeled "2UP" would be visible in the top-right corner for the second player's score.
