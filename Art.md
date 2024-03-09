@@ -10,7 +10,7 @@ The later versions become cartoon-like to be more appealing to the kids, we can 
 ![conceptart82](https://preview.redd.it/pac-man-1982-83-part-1-model-sheets-turnarounds-character-v0-3afdsm8zfzja1.jpg?width=1080&crop=smart&auto=webp&s=d674b598e010f09e04ffea69b2ec287ebc659cee)
 ![gamecubepacman](https://upload.wikimedia.org/wikipedia/en/2/2d/Pac-Man_Vs._Coverart.png)
 
-The 1980 game also has the art from the arcade machine itself, leaving the idea that the cartoon style is also present for the characters outside the game, having a clear 80s style. Meaning that the game is both pixel and cartoony from it's creation, both Pac-Man itself and the ghost enemies.
+The 1980 game also has the art from the arcade machine itself, leaving the idea that the cartoon style is also present for the characters outside the game, having a clear 80s style reflected on the serigraphy used for the title in the machine art. Meaning that the game is both pixel and cartoony from it's creation, both Pac-Man itself and the ghost enemies.
 
 ![arcade art](https://arcadedirect.co.uk/wp-content/uploads/2019/03/original-pacman-600x600.png.webp)
 ![arcade art close](https://static.wikia.nocookie.net/pacman/images/2/29/Pacman_sideart_us.jpg/revision/latest?cb=20181007194126)
