@@ -23,24 +23,24 @@ Click [here](https://github.com/LaraGuevara/Pac-Man/tree/main/game_sprites) to a
 Click [here](https://github.com/LaraGuevara/Pac-Man/tree/main/tilemap) to access the tile maps.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-Intro Animation Art:
+### Intro Animation Art:
 
 The intro to game is a presentation of every character in the game and a simple explanation of how it works. Firstly, the screen gets filled with letters, numbers and symbols of every colour, showing the range in the game. Then every character gets introduced with their name, also introducing the escape-catch mechanic with the score system. Finally, there is a short gameplay to understand how the game works. 
 
 To watch the animation click [here](https://www.youtube.com/watch?v=0ODSLvP5utI).
 
-Level art:
+### Level art:
 
 Since it's a maze game and a pixel based art, every level has a really simple design. The main focus are simple shape outliners to create a maze, such as L shapes, squares or rectangles.
 
-Level 1:
-The first level is represented by a cherry, seen in a corner. Since it's a maze game and a pixel based art, every 
+**Level 1:**
+The first level is represented by a cherry, seen in a corner. Since it's a maze game and a pixel based art. 
 To watch a gameplay click [here](https://www.youtube.com/watch?v=pxTmg7LJACs).
 
 ![level1](https://static.wikia.nocookie.net/pacman/images/e/e7/PacMaze.png/revision/latest?cb=20091031162948)
 
 
-Level 2:
+**Level 2:**
 
 The second level is exactly like the first one, however it's more difficult. To differentiate both levels you have to look witch fruit is in the bottom corner, in this case a strawberry represents level 2 in Pac-Mac games.
 To watch a gameplay click [here](https://www.youtube.com/watch?v=ACeaMnVMLM8).
