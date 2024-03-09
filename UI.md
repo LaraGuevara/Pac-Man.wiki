@@ -14,7 +14,7 @@ After the start button is pressed, the game begins and from this moment onwards 
 
 After the game over screen is displayed, the screen returns to the idle screen until another credit is inserted and therefore a new game begins. If a new high score is reached, the value will change to display it.
 
-Taking all of this into account, the menu workflow map would look like this:
+Taking all of this into account, the workflow map would look like this:
 
 ![menuworkflowpacman](https://github.com/LaraGuevara/Pac-Man/assets/159762558/06c4b5f1-b3cb-447c-83ce-dc1490087e01)
 
